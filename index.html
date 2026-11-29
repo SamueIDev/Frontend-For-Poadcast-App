@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Force the viewport to match the fixed dimensions -->
+  <meta name="viewport" content="width=390, height=844, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Blinking Dots with Typing Animation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="dotContainer"></div>
+  <div id="infoContainer">
+    <span id="randomNumber">est. 50k listening...</span>
+  </div>
+
+  <div id="imageContainer1" class="imageContainer">
+    <img src="cool.png" alt="Profile Image">
+    <div class="audioWave"></div>
+  </div>
+  <div id="founderText1" class="founderText">SamuelDEV <br> FOUNDER</div>
+
+  <div id="imageContainer2" class="imageContainer">
+    <img src="zary.png" alt="Profile Image">
+    <div class="audioWave"></div>
+  </div>
+  <div id="founderText2" class="founderText">Yoel Roth <br> MatchGroup</div>
+
+  <audio id="voiceOver" loop>
+    <source src="ep4.wav" type="audio/mp3">
+    Your browser does not support the audio element.
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>

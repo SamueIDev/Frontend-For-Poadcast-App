@@ -1,0 +1,133 @@
+/* Global fixed view styling for both desktop and mobile */
+body {
+  height: 100vh;
+  width: 390px; /* Fixed width to mimic iPhone 12 Pro */
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Styles for founder text */
+.founderText {
+  position: fixed;
+  top: 90px;
+  left: 20px;
+  color: white;
+  font-size: 12px;
+  font-family: 'Courier New', monospace;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid white;
+  animation: typingIn 0.5s steps(7, end) forwards, 
+             stayVisible 2.7s 0.5s forwards, 
+             swooshOut 0.8s 3.2s forwards;
+}
+
+@keyframes typingIn {
+  from { width: 0; }
+  to { width: 70px; } /* Adjust width as needed */
+}
+
+@keyframes stayVisible {
+  from, to { opacity: 0.8; }
+}
+
+@keyframes swooshOut {
+  from { opacity: 0.8; transform: translateX(0); }
+  to { opacity: 0; transform: translateX(20px); }
+}
+
+/* Dot container covering 3/4 of the screen height */
+#dotContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  width: 100%;
+  height: 75%;
+  gap: -9px;
+}
+
+/* Dot styling */
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  border-radius: 50%;
+  opacity: 0;
+  animation: blink 1.5s infinite ease-in-out;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+/* Styles for image containers */
+.imageContainer {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid white;
+  animation: float 4s infinite ease-in-out;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(120%);
+}
+
+/* Audio wave styling */
+.audioWave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.3));
+  opacity: 0;
+  animation: wave 1.5s infinite linear;
+}
+
+/* Random number text styling */
+#randomNumber {
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Floating animation for image containers */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Wave animation for the audio element */
+@keyframes wave {
+  0% { transform: scaleX(0); opacity: 0.5; }
+  50% { transform: scaleX(1); opacity: 0.8; }
+  100% { transform: scaleX(0); opacity: 0.5; }
+}
+
+/* Positions for the second image and its text */
+#imageContainer2 {
+  top: 102px;
+  left: 302px;
+}
+
+#founderText2 {
+  top: 176px;
+  left: 303px;
+}
